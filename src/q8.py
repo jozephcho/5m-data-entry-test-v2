@@ -20,19 +20,23 @@ Task
 
 (a) What does the buggy version actually return for [1, 2, 3, 4, 5, 6, 8], and why?
 
-    Answer:
+    Answer: 3, because odd numbers return a remainder of 1 when divided by 2, making the condition true. 
 
 (b) Fix the bug. Write the corrected function below.
     (A one-character change is enough, but you must understand why.)
 """
 
 def count_evens(numbers):
-    # your corrected code here
-    pass
-
+    count = 0
+    for n in numbers:
+        if n % 2 == 0:
+            count = count + 1
+    return count
+    
+print(count_evens([1,2,3,4,5,6,8]))
 
 """
 (c) In one sentence, explain in plain English what `n % 2 == 0` checks.
 
-    Answer:
+    Answer: The % modulo operator returns the remainder after division, so n % 2 == 0 checks whether a number is divisible by 2 without leaving a remainder.
 """
